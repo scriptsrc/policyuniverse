@@ -69,7 +69,7 @@ def call_phantom(token, output_file):
     try:
         print("Calling Phantom!")
         p = subprocess.Popen(
-            ["/usr/bin/phantomjs", console_js, token, output_file],
+            ["/home/runner/work/policyuniverse/policyuniverse/phantomjs-2.1.1-linux-x86_64/bin/phantomjs", console_js, token, output_file],
             stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,
         )
@@ -225,7 +225,7 @@ def main():
     with open("output_formatted.json", "w") as outfile:
         json.dump(service_data, outfile, indent=2, sort_keys=True)
 
-    print(json.dumps(service_data, indent=2, sort_keys=True))
+    # print(json.dumps(service_data, indent=2, sort_keys=True))
 
 
 if __name__ == "__main__":
